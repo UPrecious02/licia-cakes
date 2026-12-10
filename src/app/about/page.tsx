@@ -26,7 +26,7 @@ export default function AboutPage() {
           </p>
           <p className="text-lg leading-relaxed text-plum">
             Science taught me that measurements matter and the small details make the result. I bring that to every cake, every tray of small chops and every bottle of
-            juice that leaves my kitchen.
+            yoghurt that leaves my kitchen.
           </p>
         </div>
         <div className="flex flex-[1_1_400px] items-end gap-3.5">

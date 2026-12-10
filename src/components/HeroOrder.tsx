@@ -5,7 +5,7 @@ import { useState } from "react";
 import { whatsappLink } from "@/lib/site";
 import { WhatsAppIcon } from "./icons";
 
-const items = ["a celebration cake", "some banana bread", "a box of cake portions", "a small chops pack", "a food tray", "fresh fruit juice"];
+const items = ["a celebration cake", "a small chops platter", "some banana bread", "a cake parfait", "some milky chin chin", "creamy yoghurt", "a food tray"];
 const occasions = ["a birthday", "a wedding", "an office party", "an anniversary", "no reason at all"];
 const whens = ["this Saturday", "next week", "a date I'll share"];
 

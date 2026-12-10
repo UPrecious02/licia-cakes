@@ -7,24 +7,25 @@ import { featuredSlugs, getProduct } from "@/lib/products";
 import { site } from "@/lib/site";
 
 const slides = [
+  { src: "/images/products/cake-parfait.jpg", alt: "Cake parfaits stacked in front of the store sign" },
+  { src: "/images/products/yoghurt-strawberry.jpg", alt: "Two bottles of strawberry yoghurt" },
+  { src: "/images/products/small-chops-bowl.jpg", alt: "Puff-puff, samosa and peppered chicken" },
   { src: "/images/birthday-cake.jpg", alt: "Pink birthday cake" },
-  { src: "/images/banana-bread-stack.jpg", alt: "Stacked banana bread slices" },
-  { src: "/images/puff-puff.jpg", alt: "Bowl of puff-puff" },
-  { src: "/images/juice-bottles.jpg", alt: "Two bottles of fresh juice" },
-  { src: "/images/cake-portions-box.jpg", alt: "Box of four mini cakes" },
-  { src: "/images/small-chops-platter.jpg", alt: "Small chops platter" },
-  { src: "/images/banana-cake.jpg", alt: "Banana bread with bananas" },
+  { src: "/images/products/banana-bread-trays.jpg", alt: "Trays of banana bread with different toppings" },
+  { src: "/images/products/yoghurt-vanilla.jpg", alt: "Two bottles of vanilla yoghurt" },
+  { src: "/images/products/small-chops-box.jpg", alt: "Small chops platter in a box" },
+  { src: "/images/products/chin-chin.jpg", alt: "Pouch of milky chin chin" },
   { src: "/images/wedding-cake.jpg", alt: "Three-tier wedding cake" },
-  { src: "/images/spring-rolls.jpg", alt: "Spring rolls with dipping sauce" },
+  { src: "/images/products/banana-bread-pack.jpg", alt: "Pack of four banana breads" },
 ];
 
 const chips = [
-  { href: "/shop/", label: "Celebration cakes" },
-  { href: "/shop/", label: "Banana bread" },
-  { href: "/shop/", label: "Banana cake" },
-  { href: "/shop/", label: "Cake portions" },
-  { href: "/shop/", label: "Small chops" },
-  { href: "/shop/", label: "Fruit juice" },
+  { href: "/custom-orders/", label: "Celebration cakes" },
+  { href: "/shop/small-chops-platter/", label: "Small chops platter" },
+  { href: "/shop/banana-bread/", label: "Banana bread" },
+  { href: "/shop/cake-parfait/", label: "Cake parfait" },
+  { href: "/shop/yoghurt/", label: "Yoghurt" },
+  { href: "/shop/milky-chin-chin/", label: "Chin chin" },
 ];
 
 const steps = [
@@ -95,7 +96,7 @@ export default function Home() {
               <Image src="/images/first-birthday-cake.jpg" alt="First birthday cake with rosettes" fill sizes="(max-width: 768px) 50vw, 300px" className="object-cover" />
             </div>
             <div className="relative aspect-[3/4] overflow-hidden rounded-[18px]">
-              <Image src="/images/small-chops-platter.jpg" alt="Small chops tray for a party" fill sizes="(max-width: 768px) 50vw, 300px" className="object-cover" />
+              <Image src="/images/products/small-chops-box.jpg" alt="Small chops platter in a box" fill sizes="(max-width: 768px) 50vw, 300px" className="object-cover" />
             </div>
           </div>
         </div>

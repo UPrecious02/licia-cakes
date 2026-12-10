@@ -12,7 +12,7 @@ const pill = (on: boolean) =>
 
 export default function ProductOrder({ product }: { product: Product }) {
   const options = product.options ?? [];
-  const [optionIndex, setOptionIndex] = useState(options.length ? options.length - 1 : 0);
+  const [optionIndex, setOptionIndex] = useState(0);
   const [qty, setQty] = useState(1);
   const [mode, setMode] = useState<"Pickup" | "Delivery">("Delivery");
   const [when, setWhen] = useState("");
@@ -59,7 +59,7 @@ export default function ProductOrder({ product }: { product: Product }) {
 
       {options.length > 0 && (
         <div className="flex flex-col gap-2.5">
-          <span className="text-sm font-semibold">Size</span>
+          <span className="text-sm font-semibold">{product.optionsLabel ?? "Size"}</span>
           <div className="flex flex-wrap gap-2.5">
             {options.map((op, i) => (
               <button key={op.label} type="button" aria-pressed={i === optionIndex} onClick={() => setOptionIndex(i)} className={pill(i === optionIndex)}>
@@ -111,7 +111,7 @@ export default function ProductOrder({ product }: { product: Product }) {
         Order on WhatsApp
       </a>
       <p className="text-sm leading-relaxed text-plum">
-        Order at least {product.notice} ahead. Price and delivery fee are confirmed in chat before you pay.
+        {product.notice} Price and delivery fee are confirmed in chat before you pay.
       </p>
 
       {/* Phone: quantity + order button pinned to the bottom of the screen */}

@@ -4,7 +4,7 @@ import ShopGrid from "@/components/ShopGrid";
 
 export const metadata: Metadata = {
   title: "Shop",
-  description: "Banana bread, cake portions, small chops and fresh juice, ready to order on WhatsApp.",
+  description: "Banana bread, cake parfaits, yoghurt, milky chin chin and small chops platters, ready to order on WhatsApp.",
 };
 
 export default function ShopPage() {

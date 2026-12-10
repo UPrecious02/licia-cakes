@@ -1,10 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { naira } from "@/lib/site";
-import type { Product } from "@/lib/products";
+import { hasPriceRange, type Product } from "@/lib/products";
 
 export default function ProductCard({ product, compact = false }: { product: Product; compact?: boolean }) {
-  const from = product.options && product.options.length > 1;
   return (
     <Link
       href={`/shop/${product.slug}/`}
@@ -22,8 +21,7 @@ export default function ProductCard({ product, compact = false }: { product: Pro
       <div className={`flex flex-col gap-1.5 ${compact ? "px-3.5 pt-3 pb-4" : "px-[18px] pt-4 pb-5"}`}>
         <span className={`font-semibold ${compact ? "text-[15px]" : "text-[17px]"}`}>{product.name}</span>
         <span className="text-[15px] text-plum">
-          {from ? "From " : ""}
-          {naira(product.price)}
+          {product.platter ? `Build your own, from ${naira(product.price)}` : `${hasPriceRange(product) ? "From " : ""}${naira(product.price)}`}
         </span>
       </div>
     </Link>

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     default: `${site.name} | Cakes, small chops & food trays in Lagos`,
     template: `%s | ${site.name}`,
   },
-  description: `Custom celebration cakes, small chops, food trays, banana bread and fresh juice, baked to order in Lagos. Order on WhatsApp.`,
+  description: `Custom celebration cakes, small chops platters, banana bread, cake parfaits, milky chin chin and yoghurt, made to order in Lagos. Order on WhatsApp.`,
   openGraph: {
     title: site.name,
     description: site.tagline,

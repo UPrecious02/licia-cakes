@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ProductCard from "@/components/ProductCard";
 import ProductGallery from "@/components/ProductGallery";
+import PlatterOrder from "@/components/PlatterOrder";
 import ProductOrder from "@/components/ProductOrder";
 import { categories, getProduct, products } from "@/lib/products";
 
@@ -52,7 +53,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             <p className="text-base leading-relaxed text-plum">{product.description}</p>
           </div>
 
-          <ProductOrder product={product} />
+          {product.platter ? <PlatterOrder product={product} /> : <ProductOrder product={product} />}
 
           <dl className="grid grid-cols-1 gap-4 border-t border-rose-line pt-[18px] text-sm leading-normal sm:grid-cols-3">
             <div>

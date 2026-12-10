@@ -9,8 +9,8 @@ export const metadata: Metadata = {
 
 const kinds = [
   { title: "Celebration cakes", body: "Birthdays, weddings, anniversaries. Any tier, flavour or theme.", src: "/images/birthday-cake.jpg", alt: "Pink birthday cake" },
-  { title: "Small chops for events", body: "Puff-puff, samosa, spring rolls and more, packed per guest.", src: "/images/spring-rolls.jpg", alt: "Spring rolls" },
-  { title: "Food trays & gift boxes", body: "Surprise trays for birthdays, Val's, Christmas and office gifting.", src: "/images/small-chops-platter.jpg", alt: "Small chops platter" },
+  { title: "Small chops for events", body: "Puff-puff, samosa, spring rolls, chicken and more, packed per guest.", src: "/images/products/small-chops-box.jpg", alt: "Small chops platter in a box" },
+  { title: "Food trays & gift boxes", body: "Surprise trays for birthdays, Val's, Christmas and office gifting.", src: "/images/products/small-chops-bowl.jpg", alt: "Small chops with peppered chicken" },
 ];
 
 const gallery = [

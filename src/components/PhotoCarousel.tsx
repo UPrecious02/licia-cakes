@@ -115,7 +115,7 @@ export default function PhotoCarousel({ slides, speed = 40 }: { slides: Slide[];
       ref={trackRef}
       role="region"
       aria-roledescription="carousel"
-      aria-label="Photos of cakes, small chops and juice"
+      aria-label="Photos of cakes, small chops, yoghurt and more"
       className="relative h-[clamp(330px,40vw,500px)] cursor-grab touch-pan-y overflow-hidden select-none [mask-image:linear-gradient(to_right,transparent,#000_5%,#000_95%,transparent)]"
     >
       {slides.map((s, i) => (
