@@ -4,8 +4,8 @@ export const site = {
   baker: "Tunmise",
   tagline: "Cakes and pastries, creamy yoghurt, small chops and food trays. Made to order in Lagos.",
   // International format, digits only (no +, spaces or leading 0) for wa.me links
-  whatsapp: "2348000000000",
-  whatsappDisplay: "+234 800 000 0000",
+  whatsapp: "2348148558593",
+  whatsappDisplay: "+234 814 855 8593",
   instagram: "bloombakes.ng",
   address: "12 Admiralty Way, Lekki Phase 1, Lagos",
   hours: "Monday to Saturday, 9am to 7pm",
