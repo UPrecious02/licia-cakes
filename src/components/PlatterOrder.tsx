@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { naira, whatsappLink } from "@/lib/site";
+import { formatDate, todayISO } from "@/lib/dates";
 import type { Product } from "@/lib/products";
 import { WhatsAppIcon } from "./icons";
 
@@ -28,7 +29,7 @@ export default function PlatterOrder({ product }: { product: Product }) {
     `Hi! I'd like a small chops platter:\n` +
     chosen.map((it) => `- ${it.name} x ${it.qty} (${naira(it.qty * it.price)})`).join("\n") +
     `\nTotal: ${naira(total)}, for ${mode.toLowerCase()}` +
-    (when.trim() ? `, on ${when.trim()}` : "") +
+    (when ? `, on ${formatDate(when)}` : "") +
     `. Is it available?`;
   const href = whatsappLink(message);
 
@@ -83,11 +84,12 @@ export default function PlatterOrder({ product }: { product: Product }) {
       <label className="flex flex-col gap-2 text-sm font-semibold">
         When do you need it?
         <input
-          type="text"
+          type="date"
+          min={todayISO()}
           value={when}
           onChange={(e) => setWhen(e.target.value)}
-          placeholder="e.g. Saturday, 14 Dec"
-          className="h-12 rounded-xl border border-rose-line bg-icing px-4 text-base font-normal text-cocoa placeholder:text-plum-muted/70 focus:border-cocoa focus:outline-none"
+          suppressHydrationWarning
+          className="h-12 rounded-xl border border-rose-line bg-icing px-4 text-base font-normal text-cocoa [color-scheme:light] focus:border-cocoa focus:outline-none"
         />
       </label>
 

@@ -2,25 +2,13 @@
 
 import { useState } from "react";
 import { whatsappLink } from "@/lib/site";
+import { formatDate, todayISO } from "@/lib/dates";
 import { WhatsAppIcon } from "./icons";
 
 const types = ["Celebration cake", "Small chops", "Food tray", "Something else"];
 
 const inputClass =
   "h-12 rounded-xl border border-[#5b463d] bg-cocoa-soft px-3.5 text-base font-normal text-[#fff7f2] placeholder:text-[#bfa79c] focus:border-rose focus:outline-none";
-
-// Today as YYYY-MM-DD in the visitor's local time, used to stop past dates being picked
-function todayISO() {
-  const d = new Date();
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-}
-
-// "2026-12-21" -> "Mon 21 Dec 2026"
-function formatDate(iso: string) {
-  const [y, m, d] = iso.split("-").map(Number);
-  if (!y || !m || !d) return iso;
-  return new Date(y, m - 1, d).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
-}
 
 export default function CustomOrderForm() {
   const [type, setType] = useState(types[0]);
