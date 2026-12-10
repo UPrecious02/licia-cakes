@@ -1,0 +1,65 @@
+@import "tailwindcss";
+@import "@fontsource-variable/bricolage-grotesque";
+@import "@fontsource-variable/inter";
+
+@theme {
+  --color-blush: #f8d7de;      /* page background */
+  --color-icing: #ffeef1;      /* cards, raised surfaces */
+  --color-cocoa: #2a1712;      /* main text, dark sections */
+  --color-cocoa-soft: #3a241c; /* inputs on dark */
+  --color-plum: #5b2e33;       /* secondary text on pink */
+  --color-plum-muted: #7a3b45; /* small labels */
+  --color-berry: #b0244f;      /* accent, links */
+  --color-berry-deep: #7a1636;
+  --color-rose: #ffb3c6;       /* accent on dark */
+  --color-rose-line: #edb7c3;  /* borders on pink */
+  --color-butter: #ffe3a3;
+  --color-latte: #e8d6ce;      /* body text on dark */
+  --color-whatsapp: #0b7a3e;
+
+  --font-display: "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-blush);
+    color: var(--color-cocoa);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+  ::selection {
+    background: var(--color-berry);
+    color: #fff;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-berry);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+/* Keep the footer clear of the pinned order bar on phone product pages */
+@media (max-width: 767px) {
+  body:has([data-sticky-order]) footer {
+    padding-bottom: 96px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
